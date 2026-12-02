@@ -1,13 +1,13 @@
 # Momus
 
+![Momus scraping a place's Google Maps reviews, then its verdict on whether they look genuine](docs/demo.webp)
+
+An apartment can look good in its photos and still be a year's lease you'd rather not sign. Momus is a browser extension that reads every Google Maps review for a place and analyzes their statistics to check whether they're genuine. It also pulls out what residents complain about, from leaks to management, before you spend a weekend on tours.
+
 [![Release](https://img.shields.io/github/v/release/andres-al-campos/Momus?color=007ec6)](https://github.com/andres-al-campos/Momus/releases/latest)
 ![Chrome](https://img.shields.io/badge/Chrome-555555?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI%2BPHBhdGggZmlsbD0iI0VBNDMzNSIgZD0iTTI0IDJhMjIgMjIgMCAwIDEgMTkuMDUgMTFIMjRhMTEgMTEgMCAwIDAtMTAuMiA2LjlMNS42IDEyQTIyIDIyIDAgMCAxIDI0IDJ6Ii8%2BPHBhdGggZmlsbD0iIzM0QTg1MyIgZD0iTTQuOTUgMTMgMTQuNDcgMjkuNUExMSAxMSAwIDAgMCAyNiAzNC44TDIxIDQ1LjhBMjIgMjIgMCAwIDEgNC45NSAxM3oiLz48cGF0aCBmaWxsPSIjRkJCQzA0IiBkPSJNNDMuMDUgMTNBMjIgMjIgMCAwIDEgMjEuNSA0NS45TDMzLjUgMjkuNUExMSAxMSAwIDAgMCAzMCAxM3oiLz48Y2lyY2xlIGN4PSIyNCIgY3k9IjI0IiByPSIxMC41IiBmaWxsPSIjZmZmIi8%2BPGNpcmNsZSBjeD0iMjQiIGN5PSIyNCIgcj0iOC40IiBmaWxsPSIjNDI4NUY0Ii8%2BPC9zdmc%2B)
 ![Firefox 142+](https://img.shields.io/badge/Firefox_142%2B-555555?logo=firefoxbrowser&logoColor=FF7139)
 [![License](https://img.shields.io/github/license/andres-al-campos/Momus?color=2a8f3a)](LICENSE)
-
-![Momus scraping a place's Google Maps reviews, then its verdict on whether they look genuine](docs/demo.webp)
-
-An apartment can look good in its photos and still be a year's lease you'd rather not sign. Momus is a browser extension that reads every Google Maps review for a place and analyzes their statistics to check whether they're genuine. It also pulls out what residents complain about, from leaks to management, before you spend a weekend on tours.
 
 ## Why Momus
 
