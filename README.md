@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="icons/icon-96.png" width="96" alt="">
+<img src="icons/icon-128.png" width="128" alt="">
 
 # Momus
 
